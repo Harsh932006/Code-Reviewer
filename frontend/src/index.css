@@ -1,0 +1,129 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root{
+  height: 100%;
+  width: 100%;
+}
+
+body{
+  background-color: #393838f4;
+  color: #fff;
+}
+
+.navbar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #111;
+  margin: 0.5rem 1rem;
+  border-radius: 1rem;
+}
+
+.nav-btns{
+  display: flex;
+  gap: 2rem;
+}
+
+
+.nav-btns .nav-link{
+  text-decoration: none;
+  color: #111;
+  padding: 0.5rem 2rem;
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  font-weight: 800;
+  font-size: 1.1rem;
+  background-color: #fff;
+}
+
+.nav-btns .nav-link:active{
+  background-color: #aba6a6;
+  transform: scale(0.9);
+}
+
+.welcome-home{
+  height: 70vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 10rem;
+  gap: 1rem;
+}
+
+.welcome-home h1{
+  font-size: 5rem;
+}
+
+.welcome-home p{
+  font-size: 1.5rem;
+  width: 50%;
+  text-align: center;
+}
+
+.app{
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.left{
+  height: 100%;
+  width: 50%;
+  background-color: #111;
+  border-radius: 1rem;
+  /* padding: 1.5rem 1.8rem; */
+  position: relative;
+  margin: 0;
+  overflow: auto;
+}
+
+.left .code, .code pre, .code pre code{
+  height: 100%;
+  width: 100%;
+  border-radius: 1.2rem;
+  /* margin: 0; */
+  /* background-color: #111; */
+}
+
+.left button{
+  position: absolute;
+  bottom: 1rem;
+  right: 1rem;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  /* font-size: 1.1rem; */
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+
+.left button:active{
+  background-color: #c1b8b8b4;
+  transform: scale(0.9);
+}
+
+.right{
+  height: 100%;
+  width: 50%;
+  background-color: #2a2929;
+  border-radius: 1rem;
+  padding: 1rem 2rem;
+  overflow: auto;
+}
+
+pre[class*="language-"] {
+  margin: 0 !important;
+  padding: 1rem !important;
+  border-radius: 1rem;
+}
